@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Store Name</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      color: #222;
+      line-height: 1.5;
+    }
+    header {
+      background: #111;
+      color: white;
+      padding: 18px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-size: 1.4rem;
+      font-weight: bold;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      margin-left: 16px;
+      font-size: 0.95rem;
+    }
+    .hero {
+      background: linear-gradient(135deg, #111, #333);
+      color: white;
+      padding: 72px 24px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 2.4rem;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      max-width: 700px;
+      margin: 0 auto 20px;
+      opacity: 0.9;
+    }
+    .button {
+      display: inline-block;
+      background: #fff;
+      color: #111;
+      text-decoration: none;
+      padding: 12px 18px;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    section {
+      padding: 56px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 28px;
+      font-size: 2rem;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: white;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    }
+    .card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      display: block;
+    }
+    .card-content {
+      padding: 18px;
+    }
+    .price {
+      font-size: 1.1rem;
+      font-weight: bold;
+      margin: 8px 0 14px;
+    }
+    .buy-btn {
+      display: inline-block;
+      background: #111;
+      color: white;
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    .about, .contact {
+      background: white;
+      border-radius: 14px;
+      padding: 30px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    }
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 24px;
+      margin-top: 30px;
+    }
+    .note {
+      font-size: 0.9rem;
+      color: #666;
+      margin-top: 12px;
+    }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.9rem; }
+      .nav-links a { margin-left: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <!-- EDIT THIS: Change your store name below -->
+      <div class="brand">Your Store Name</div>
+      <div class="nav-links">
+        <a href="#products">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <!-- EDIT THIS: Replace with your headline and short description -->
+    <h1>Modern Products for Everyday Life</h1>
+    <p>Welcome to your online store. Add your brand message here so customers instantly know what you sell and why they should buy from you.</p>
+    <a class="button" href="#products">Shop Now</a>
+  </section>
+
+  <section id="products">
+    <h2 class="section-title">Featured Products</h2>
+    <div class="products">
+      <!-- PRODUCT 1 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=900&q=80" alt="Product 1" />
+        <div class="card-content">
+          <h3>Product One</h3>
+          <p>Write a short description of your product here.</p>
+          <div class="price">$29.99</div>
+          <!-- EDIT THIS: Replace # with your Stripe payment link or product page link -->
+          <a class="buy-btn" href="#" target="_blank">Buy Now</a>
+        </div>
+      </div>
+
+      <!-- PRODUCT 2 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80" alt="Product 2" />
+        <div class="card-content">
+          <h3>Product Two</h3>
+          <p>Write a short description of your product here.</p>
+          <div class="price">$39.99</div>
+          <a class="buy-btn" href="#" target="_blank">Buy Now</a>
+        </div>
+      </div>
+
+      <!-- PRODUCT 3 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=900&q=80" alt="Product 3" />
+        <div class="card-content">
+          <h3>Product Three</h3>
+          <p>Write a short description of your product here.</p>
+          <div class="price">$49.99</div>
+          <a class="buy-btn" href="#" target="_blank">Buy Now</a>
+        </div>
+      </div>
+    </div>
+    <p class="note">Tip: For a beginner-friendly checkout, replace each Buy Now button link with a Stripe Payment Link.</p>
+  </section>
+
+  <section id="about">
+    <div class="about">
+      <h2>About Your Brand</h2>
+      <p>Tell people who you are, what you sell, and what makes your brand different. Keep it simple and clear.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>Contact</h2>
+      <p>Email: your@email.com</p>
+      <p>Instagram: @yourbrand</p>
+      <p>TikTok: @yourbrand</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Your Store Name. All rights reserved.</p>
+  </footer>
+</body>
+</html>
